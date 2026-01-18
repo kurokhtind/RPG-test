@@ -1,0 +1,5 @@
+{
+  "name": "Eternal Shards: RPG Edition",
+  "description": "A modernized, optimized React port of the roguelike RPG Eternal Shards. Features a turn-based dungeon crawler engine using Phaser 3, reactive UI with Tailwind CSS, and persistent state management.",
+  "requestFramePermissions": []
+}
